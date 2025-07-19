@@ -86,47 +86,55 @@ const Resume = () => {
     },
   ];
 
-  const skillCategories = [
-    {
-      title: 'Languages',
-      skills: [
-        { name: 'Python', logo: 'public/icons/python.svg' },
-        { name: 'C', logo: 'public/icons/c.svg' },
-        { name: 'C++', logo: 'public/icons/cplusplus.svg' },
-        { name: 'Numpy', logo: 'public/icons/numpy.svg' },
-        { name: 'Pandas', logo: 'public/icons/pandas.svg' },
-        { name: 'SQL', logo: 'public/icons/mysql.svg' },
-        { name: 'React JS', logo: 'public/icons/react.svg' },
-        { name: 'Scikit-Learn', logo: 'public/icons/scikitlearn.svg' },
-        { name: 'Streamlit', logo: 'public/icons/streamlit.svg' },
-      ]
-    },
-    {
-      title: 'Frameworks',
-      skills: [
-        { name: 'TensorFlow', logo: 'public/icons/tensorflow.svg' },
-        { name: 'PyTorch', logo: 'public/icons/pytorch.svg' },
-        { name: 'Flask', logo: 'public/icons/flask.svg' },
-        { name: 'FastAPI', logo: 'public/icons/fastapi.svg' },
-        { name: 'OpenCV', logo: 'public/icons/opencv.svg' },
-        { name: 'Hugging Face', logo: 'public/icons/huggingface.svg' },
-        { name: 'Gemini', logo: 'public/icons/googlegemini.svg' },
-      ]
-    },
-    {
-      title: 'Developer Tools',
-      skills: [
-        { name: 'GitHub', logo: 'public/icons/github.svg' },
-        { name: 'Docker', logo: 'public/icons/docker.svg' },
-        { name: 'Azure', logo: 'public/icons/azure.svg' },
-        { name: 'MongoDB', logo: 'public/icons/mongodb.svg' },
-        { name: 'Excel', logo: 'public/icons/excel.svg' },
-        { name: 'LaTeX', logo: 'public/icons/latex.svg' },
-        { name: 'VS Code', logo: 'public/icons/vscode.svg' },
-        { name: 'PyCharm', logo: 'public/icons/pycharm.svg' }
-      ]
-    }
-  ];
+const skillCategories = [
+  {
+    title: 'Languages',
+    skills: [
+      { name: 'Python', logo: '/icons/python.svg' },
+      { name: 'C', logo: '/icons/c.svg' },
+      { name: 'C++', logo: '/icons/cplusplus.svg' },
+      { name: 'Numpy', logo: '/icons/numpy.svg' },
+      { name: 'Pandas', logo: '/icons/pandas.svg' },
+      { name: 'SQL', logo: '/icons/mysql.svg' },
+      { name: 'React JS', logo: '/icons/reactjs.svg' },
+      { name: 'Scikit-Learn', logo: '/icons/scikitlearn.svg' },
+      { name: 'Streamlit', logo: '/icons/streamlit.svg' },
+      { name: 'Plotly', logo: '/icons/plotly.svg' },
+    ]
+  },
+  {
+    title: 'Frameworks',
+    skills: [
+      { name: 'TensorFlow', logo: '/icons/tensorflow.svg' },
+      { name: 'PyTorch', logo: '/icons/pytorch.svg' },
+      { name: 'Flask', logo: '/icons/flask.svg' },
+      { name: 'FastAPI', logo: '/icons/fastapi.svg' },
+      { name: 'OpenCV', logo: '/icons/opencv.svg' },
+      { name: 'Hugging Face', logo: '/icons/huggingface.svg' },
+      { name: 'Gemini', logo: '/icons/gemini.svg' },
+      { name: 'Figma', logo: '/icons/figma.svg' },
+      { name: 'MongoDB', logo: '/icons/mongodb.svg' },
+      { name: 'Blender', logo: '/icons/blender.svg' },
+      { name: 'SupaBase', logo: '/icons/supabase.svg' },
+    ]
+  },
+  {
+    title: 'Developer Tools',
+    skills: [
+      { name: 'GitHub', logo: '/icons/github.svg' },
+      { name: 'Git', logo: '/icons/git.svg' },
+      { name: 'Docker', logo: '/icons/docker.svg' },
+      { name: 'Azure', logo: '/icons/azure.svg' },
+      { name: 'MongoDB', logo: '/icons/mongodb.svg' },
+      { name: 'Excel', logo: '/icons/excel.svg' },
+      { name: 'LaTeX', logo: '/icons/latex.svg' },
+      { name: 'VS Code', logo: '/icons/vscode.svg' },
+      { name: 'Anaconda', logo: '/icons/anaconda.svg' },
+      { name: 'PyCharm', logo: '/icons/pycharm.svg' }
+    ]
+  }
+];
+
 
   const certifications = [
     {

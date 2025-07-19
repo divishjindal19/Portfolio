@@ -80,9 +80,9 @@ export const HeroSection = () => {
                 </Button>
               </a>
               {/* Mail (using img from public folder, or you can switch back to Lucide Mail if preferred) */}
-              <a href="https://x.com/Divish_Jindal" target="_blank" rel="noopener noreferrer">
+              <a href="mailto:divishjindal1005@gmail.com" target="_blank" rel="noopener noreferrer">
                 <Button variant="ghost" size="icon" className="w-12 h-12 rounded-full border border-primary/20 glow-border hover:border-primary/40 group">
-                  <img src="/icons/twiiter.svg" alt="Mail" className="w-5 h-5 group-hover:text-primary transition-colors" />
+                  <img src="/icons/mail.svg" alt="Mail" className="w-5 h-5 group-hover:text-primary transition-colors" />
                   {/* Or use <Mail className="w-5 h-5 group-hover:text-primary transition-colors" /> if you import Mail from lucide-react */}
                 </Button>
               </a>
