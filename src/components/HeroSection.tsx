@@ -39,7 +39,7 @@ export const HeroSection = () => {
 
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-6">
             <a
-              href="https://drive.google.com/file/d/1Ssqp3D_TmVgfgm2Ie2zAbSlrzLUCDD5Z/view?usp=sharing"
+              href="https://drive.google.com/file/d/1mUTRT59P_Uq-Un3BjreG1Zh4J74fpiIX/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
             >
