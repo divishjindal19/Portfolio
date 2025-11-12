@@ -1,0 +1,212 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Futuristic Dark Theme */
+    --background: 210 11% 4%;
+    --foreground: 210 40% 98%;
+
+    --card: 210 11% 6%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 210 11% 6%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 158 64% 52%;
+    --primary-foreground: 210 11% 4%;
+
+    --secondary: 210 11% 8%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 210 11% 8%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 193 76% 48%;
+    --accent-foreground: 210 11% 4%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 210 11% 12%;
+    --input: 210 11% 8%;
+    --ring: 158 64% 52%;
+
+    --radius: 0.75rem;
+
+    /* Custom Futuristic Colors */
+    --neon-green: 158 64% 52%;
+    --neon-blue: 193 76% 48%;
+    --dark-bg: 210 11% 4%;
+    --dark-surface: 210 11% 6%;
+    --dark-border: 210 11% 12%;
+    --glow-shadow: 158 64% 52%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(158 64% 52%), hsl(193 76% 48%));
+    --gradient-dark: linear-gradient(135deg, hsl(210 11% 4%), hsl(210 11% 8%));
+    --gradient-card: linear-gradient(135deg, hsl(210 11% 6%), hsl(210 11% 8%));
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-glow: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .light {
+    /* Light Theme */
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+
+    --primary: 158 64% 52%;
+    --primary-foreground: 355.7 100% 97.3%;
+
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+
+    --accent: 193 76% 48%;
+    --accent-foreground: 240 5.9% 10%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 158 64% 52%;
+
+    /* Custom Light Theme Colors */
+    --neon-green: 158 64% 52%;
+    --neon-blue: 193 76% 48%;
+    --dark-bg: 0 0% 100%;
+    --dark-surface: 0 0% 98%;
+    --dark-border: 240 5.9% 90%;
+    --glow-shadow: 158 64% 52%;
+
+    /* Light Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(158 64% 52%), hsl(193 76% 48%));
+    --gradient-dark: linear-gradient(135deg, hsl(0 0% 100%), hsl(240 4.8% 95.9%));
+    --gradient-card: linear-gradient(135deg, hsl(0 0% 100%), hsl(240 4.8% 95.9%));
+  }
+
+  .dark {
+    /* Futuristic Dark Theme - same as root */
+    --background: 210 11% 4%;
+    --foreground: 210 40% 98%;
+
+    --card: 210 11% 6%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 210 11% 6%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 158 64% 52%;
+    --primary-foreground: 210 11% 4%;
+
+    --secondary: 210 11% 8%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 210 11% 8%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 193 76% 48%;
+    --accent-foreground: 210 11% 4%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 210 11% 12%;
+    --input: 210 11% 8%;
+    --ring: 158 64% 52%;
+
+    /* Custom Dark Colors */
+    --gradient-dark: linear-gradient(135deg, hsl(210 11% 4%), hsl(210 11% 8%));
+    --gradient-card: linear-gradient(135deg, hsl(210 11% 6%), hsl(210 11% 8%));
+
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    background: var(--gradient-dark);
+  }
+}
+
+@layer components {
+  .glow-text {
+    text-shadow: 0 0 20px hsl(var(--neon-green) / 0.5);
+  }
+  
+  .glow-border {
+    border: 1px solid hsl(var(--neon-green) / 0.3);
+    box-shadow: 0 0 20px hsl(var(--neon-green) / 0.1);
+  }
+  
+  .glow-card {
+    background: var(--gradient-card);
+    border: 1px solid hsl(var(--border));
+    box-shadow: 0 8px 32px hsl(var(--background) / 0.1),
+                0 0 1px hsl(var(--neon-green) / 0.2);
+    backdrop-filter: blur(20px);
+  }
+  
+  .hero-gradient {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .floating-animation {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  .pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes pulse-glow {
+  from { box-shadow: 0 0 20px hsl(var(--neon-green) / 0.2); }
+  to { box-shadow: 0 0 40px hsl(var(--neon-green) / 0.6), 0 0 60px hsl(var(--neon-blue) / 0.2); }
+}
