@@ -82,14 +82,10 @@
     "typescript": "^5.5.3",
     "typescript-eslint": "^8.0.1",
     "vite": "^5.4.1"
-<<<<<<< HEAD
   },
   "description": "",
   "main": "eslint.config.js",
   "keywords": [],
   "author": "",
   "license": "ISC"
-=======
-  }
->>>>>>> 896e1242418d930c276a6a1a930a9853b5bb51fc
 }
