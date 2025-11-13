@@ -41,7 +41,6 @@ const Resume = () => {
 
   const experiences = [
     {
-<<<<<<< HEAD
   company: 'Manav Rachna International Institute of Research and Studies — CDP Department',
   role: 'Data Analyst Intern',
   location: 'Faridabad, India',
@@ -56,8 +55,6 @@ const Resume = () => {
 },
 
     {
-=======
->>>>>>> 896e1242418d930c276a6a1a930a9853b5bb51fc
       company: 'Future Intern',
       role: 'Data Analyst Intern',
       location: 'Banglore, KR',
